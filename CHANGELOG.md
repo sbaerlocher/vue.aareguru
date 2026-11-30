@@ -21,6 +21,8 @@ and [human-readable changelog](https://keepachangelog.com/en/1.0.0/).
   `dist/types/src/types/index.d.ts`
 - **Build**: `pnpm build` fails when a `types` path in `package.json` or a relative import in
   `dist/types` does not resolve
+- **Storybook**: Register `@storybook/addon-docs` and `@storybook/addon-a11y`, so
+  `pnpm build:storybook` compiles the Showcase MDX page and the accessibility panel loads
 
 ### Security
 
