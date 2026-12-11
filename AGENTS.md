@@ -23,7 +23,7 @@ tests/
   browser/         Vitest browser specs (Playwright, Chromium)
 .storybook/        Storybook configuration
 scripts/           install-hooks.mjs (git hook installer), check-types.mjs (build guard)
-.github/workflows/ pull-request.yml, tag.yml, weekly-security.yml
+.github/workflows/ pull-request.yml, pull-request-review.yml, tag.yml, weekly-security.yml
 lefthook.yml       git hooks
 vite.config.ts     library build
 vitest.config.ts   test projects `unit` and `browser`
@@ -67,7 +67,8 @@ Defined in `lefthook.yml`, installed by the `prepare` script
 All jobs call reusable workflows from `sbaerlocher/.github`.
 
 - `.github/workflows/pull-request.yml` — on PRs to `main`: quality, tests and build
-  (`ci-js`), CodeQL, Claude code review
+  (`ci-js`), CodeQL
+- `.github/workflows/pull-request-review.yml` — on PRs to `main`: Claude code review
 - `.github/workflows/tag.yml` — on `v*` tags or manual dispatch: npm release with
   provenance and SBOM, GitHub release. Publishing runs the `prepublishOnly` script
   (`pnpm typecheck && pnpm test:coverage`).
