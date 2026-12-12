@@ -13,6 +13,11 @@ and [human-readable changelog](https://keepachangelog.com/en/1.0.0/).
 - **Renovate**: Widen `peerDependencies` only when a new major is released instead of bumping
   the floor on every release
 
+### Removed
+
+- **Engines**: **BREAKING** Drop Node.js 20 (end-of-life) from `engines.node`; the package
+  now requires Node.js `>=22.12.0`. Consumers on Node.js 20 must upgrade to Node.js 22.12 or newer
+
 ### Fixed
 
 - **Types**: Type declarations from the main entry now resolve; `src/types/index.d.ts` became
