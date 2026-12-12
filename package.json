@@ -8,7 +8,7 @@
   "unpkg": "dist/vue.aareguru.js",
   "jsdelivr": "dist/vue.aareguru.js",
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": ">=22.12.0"
   },
   "packageManager": "pnpm@12.26.0",
   "scripts": {
