@@ -20,7 +20,7 @@ If you experience or witness unacceptable behavior, please report it by opening 
 
 ### Prerequisites
 
-- Node.js >= 22.12.0
+- Node.js in the version pinned in `.nvmrc`
 - pnpm >= 9.x (via corepack)
 - Git
 
