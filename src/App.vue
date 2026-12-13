@@ -5,7 +5,7 @@
       For interactive documentation, run:
       <code>npm run storybook</code>
     </p>
-    <hr />
+    <hr>
     <h2>Quick Test</h2>
     <AareGuru city="bern" />
   </div>

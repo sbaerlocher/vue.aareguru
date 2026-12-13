@@ -1,9 +1,9 @@
-import { defineConfig } from "vitest/config";
-import vue from "@vitejs/plugin-vue";
-import { fileURLToPath, URL } from "node:url";
 import path from "node:path";
+import { fileURLToPath, URL } from "node:url";
 import { storybookTest } from "@storybook/addon-vitest/vitest-plugin";
+import vue from "@vitejs/plugin-vue";
 import { playwright } from "@vitest/browser-playwright";
+import { defineConfig } from "vitest/config";
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 

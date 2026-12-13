@@ -18,8 +18,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, watch, onMounted, onBeforeUnmount } from "vue";
 import axios from "axios";
+import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import type { AareData, RetryEvent } from "../types";
 
 // Allowed cities for the Aareguru API

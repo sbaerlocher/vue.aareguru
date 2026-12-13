@@ -1,13 +1,8 @@
 pre-commit:
-  parallel: true
   commands:
-    prettier:
-      glob: "*.{vue,ts,js,cjs,mjs,json,md,css,yml,yaml}"
-      run: pnpm exec prettier --write {staged_files}
-      stage_fixed: true
-    eslint:
-      glob: "*.{js,cjs,mjs,ts,vue}"
-      run: pnpm exec eslint --fix {staged_files}
+    biome:
+      glob: "*.{vue,ts,js,cjs,mjs,json,jsonc,css,html}"
+      run: pnpm exec biome check --write --no-errors-on-unmatched {staged_files}
       stage_fixed: true
 
 pre-push:

@@ -1,5 +1,5 @@
-import { ref, readonly } from "vue";
 import axios from "axios";
+import { readonly, ref } from "vue";
 import type { AllowedCity } from "../types";
 
 /**

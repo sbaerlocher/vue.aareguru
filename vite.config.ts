@@ -1,7 +1,7 @@
-import { defineConfig } from "vite";
-import vue from "@vitejs/plugin-vue";
-import { fileURLToPath, URL } from "node:url";
 import { resolve } from "node:path";
+import { fileURLToPath, URL } from "node:url";
+import vue from "@vitejs/plugin-vue";
+import { defineConfig } from "vite";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
@@ -47,13 +47,11 @@ export default defineConfig(({ mode }) => {
                 axios: "axios"
               },
               assetFileNames: (assetInfo): string => {
-                if (Array.isArray(assetInfo.names) && assetInfo.names[0] === "style.css") {
+                const name = Array.isArray(assetInfo.names) ? assetInfo.names[0] : undefined;
+                if (name === "style.css") {
                   return "vue.aareguru.css";
                 }
-                if (Array.isArray(assetInfo.names) && assetInfo.names.length > 0) {
-                  return assetInfo.names[0]!;
-                }
-                return "assets/[name].[ext]";
+                return name ?? "assets/[name].[ext]";
               }
             }
           },

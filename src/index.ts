@@ -2,27 +2,25 @@ import AareGuru from "./components/AareGuru.vue";
 
 export default AareGuru;
 
+export type {
+  CityData,
+  ForecastData,
+  HistoryData,
+  HistoryDataPoint,
+  HistoryRange
+} from "./composables";
 // Export composables
-export { useCities, useHistory, useForecast } from "./composables";
-
+export { useCities, useForecast, useHistory } from "./composables";
 // Export types
 export type {
   AareData,
-  AareGuruProps,
   AareGuruEmits,
   AareGuruExposed,
-  WeatherForecast,
-  WeatherCurrent,
-  WeatherToday,
-  WeatherPeriod,
+  AareGuruProps,
+  AllowedCity,
   RetryEvent,
-  AllowedCity
+  WeatherCurrent,
+  WeatherForecast,
+  WeatherPeriod,
+  WeatherToday
 } from "./types";
-
-export type {
-  CityData,
-  HistoryData,
-  HistoryDataPoint,
-  HistoryRange,
-  ForecastData
-} from "./composables";

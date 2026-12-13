@@ -1,8 +1,6 @@
-export { useCities } from "./useCities";
 export type { CityData } from "./useCities";
-
-export { useHistory } from "./useHistory";
-export type { HistoryData, HistoryDataPoint, HistoryRange } from "./useHistory";
-
-export { useForecast } from "./useForecast";
+export { useCities } from "./useCities";
 export type { ForecastData } from "./useForecast";
+export { useForecast } from "./useForecast";
+export type { HistoryData, HistoryDataPoint, HistoryRange } from "./useHistory";
+export { useHistory } from "./useHistory";
