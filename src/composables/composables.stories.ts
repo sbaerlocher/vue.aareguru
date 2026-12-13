@@ -1,10 +1,9 @@
-/* eslint-disable vue/one-component-per-file */
 import type { Meta, StoryObj } from "@storybook/vue3-vite";
 import { defineComponent, h, ref } from "vue";
-import { useCities } from "./useCities";
-import { useHistory } from "./useHistory";
 import AareGuru from "../components/AareGuru.vue";
 import type { AllowedCity } from "../types";
+import { useCities } from "./useCities";
+import { useHistory } from "./useHistory";
 
 // Wrapper component for useCities demo
 const CitiesDemo = defineComponent({
@@ -142,8 +141,9 @@ const HistoryDemo = defineComponent({
                           "display: flex; align-items: end; gap: 2px; height: 100px; background: #f5f5f5; padding: 8px; border-radius: 4px;"
                       },
                       data.value.temperature.slice(-50).map((point, i) => {
-                        const min = Math.min(...data.value!.temperature.map((p) => p.value));
-                        const max = Math.max(...data.value!.temperature.map((p) => p.value));
+                        const values = data.value?.temperature.map((p) => p.value) ?? [];
+                        const min = Math.min(...values);
+                        const max = Math.max(...values);
                         const height = ((point.value - min) / (max - min)) * 80 + 10;
                         return h("div", {
                           key: i,

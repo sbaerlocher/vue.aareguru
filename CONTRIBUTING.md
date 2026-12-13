@@ -77,17 +77,18 @@ describe("AareGuru.vue", () => {
 
 ## Linting
 
-### Running ESLint
+### Running Biome
 
 ```bash
 pnpm lint              # Run linting
-pnpm lint:fix          # Auto-fix issues
+pnpm lint:fix          # Auto-fix lint issues
+pnpm format            # Format files
+pnpm format:check      # Check formatting
 ```
 
 ### Code Style
 
-- Vue 3 Recommended Rules
-- ESLint Recommended
+- Biome recommended rules
 - Composition API with `<script setup>`
 - TypeScript for all new files
 

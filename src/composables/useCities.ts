@@ -1,5 +1,5 @@
-import { ref, readonly } from "vue";
 import axios from "axios";
+import { readonly, ref } from "vue";
 
 /**
  * City data from the Aareguru API

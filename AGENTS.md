@@ -27,8 +27,7 @@ scripts/           install-hooks.mjs (git hook installer), check-types.mjs (buil
 lefthook.yml       git hooks
 vite.config.ts     library build
 vitest.config.ts   test projects `unit` and `browser`
-eslint.config.js   ESLint flat config
-.prettierrc.yml    Prettier config
+biome.json         Biome lint and format config
 ```
 
 Leftovers not used by any `package.json` script: `src/App.vue`, `src/main.ts` and
@@ -47,8 +46,8 @@ pnpm test             # Vitest project `unit` (happy-dom)
 pnpm test:browser     # Vitest project `browser` (Playwright, Chromium)
 pnpm test:coverage    # unit tests with coverage
 pnpm typecheck        # vue-tsc --noEmit
-pnpm lint             # ESLint on src/ and tests/
-pnpm format:check     # Prettier check
+pnpm lint             # Biome lint
+pnpm format:check     # Biome format check
 pnpm validate         # format:check + typecheck + lint + test
 pnpm build            # library bundle + type declarations into dist/
 pnpm build:storybook  # static Storybook build
@@ -59,7 +58,7 @@ pnpm build:storybook  # static Storybook build
 Defined in `lefthook.yml`, installed by the `prepare` script
 (`scripts/install-hooks.mjs`):
 
-- pre-commit: Prettier and ESLint (`--fix`) on staged files
+- pre-commit: `biome check --write` on staged files
 - pre-push: `pnpm typecheck` and `pnpm test`
 
 ## CI/CD

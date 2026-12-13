@@ -1,6 +1,6 @@
-import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
-import { mount, flushPromises } from "@vue/test-utils";
+import { flushPromises, mount } from "@vue/test-utils";
 import axios from "axios";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import AareGuru from "@/components/AareGuru.vue";
 import type { AareData } from "@/types";
 
