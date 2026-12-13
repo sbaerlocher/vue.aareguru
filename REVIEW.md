@@ -22,7 +22,7 @@ Out of scope:
 
 - All tests pass (`pnpm test`)
 - TypeScript type check passes (`pnpm typecheck`)
-- ESLint passes (`pnpm lint`)
+- Biome lint passes (`pnpm lint`)
 - No secrets committed
 - New features include tests
 - Public API changes reflected in types (`src/types/index.ts`)
