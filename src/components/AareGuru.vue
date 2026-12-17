@@ -201,7 +201,7 @@ function setupAutoRefresh(): void {
   clearAutoRefresh();
   if (props.autoRefresh && props.cacheTimeout > 0) {
     refreshInterval.value = setInterval(() => {
-      fetchDataWithRetry();
+      refresh();
     }, props.cacheTimeout);
   }
 }

@@ -30,6 +30,8 @@ and [human-readable changelog](https://keepachangelog.com/en/1.0.0/).
   `dist/types` does not resolve
 - **Storybook**: Register `@storybook/addon-docs` and `@storybook/addon-a11y`, so
   `pnpm build:storybook` compiles the Showcase MDX page and the accessibility panel loads
+- **Component**: `autoRefresh` reloads the data on every `cacheTimeout` interval; with API latency
+  the cache check skipped every second tick, so data refreshed only every `2 × cacheTimeout`
 
 ### Security
 

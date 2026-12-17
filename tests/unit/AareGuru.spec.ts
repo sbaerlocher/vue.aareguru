@@ -339,6 +339,27 @@ describe("AareGuru.vue", () => {
       expect(mockedAxios.get).toHaveBeenCalledTimes(2);
     });
 
+    it("refreshes on every interval tick when the API responds with latency", async () => {
+      mockedAxios.get.mockImplementation(
+        () =>
+          new Promise((resolve) => {
+            setTimeout(() => resolve({ data: mockAareData }), 1000);
+          })
+      );
+
+      mount(AareGuru, {
+        props: { autoRefresh: true, cacheTimeout: 5000 }
+      });
+      await vi.advanceTimersByTimeAsync(1000);
+
+      expect(mockedAxios.get).toHaveBeenCalledTimes(1);
+
+      await vi.advanceTimersByTimeAsync(5000);
+      await vi.advanceTimersByTimeAsync(5000);
+
+      expect(mockedAxios.get).toHaveBeenCalledTimes(3);
+    });
+
     it("does not auto-refresh when autoRefresh is disabled", async () => {
       mockedAxios.get.mockResolvedValue({ data: mockAareData });
 
